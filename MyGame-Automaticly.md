@@ -3,12 +3,12 @@ The class creates a game and, with the help of algorithms, allows automatic play
 ***
 
 **parameters:**
-game_service game - Stores the game data from within the server.
-ArrayList <Fruit> _fruit - A list that stores the given "fruits".
-List <edge_data> targets - A list that stores the ribs with fruit.
-HashMap <Integer, Bots> Robots -HashMap which contains the robots and saves them by the ID of each.
-graph _graph- contains the graph on which the game is held.
-private int botToMove- Saves the robot you want to move.
+* game_service game - Stores the game data from within the server.
+* ArrayList <Fruit> _fruit - A list that stores the given "fruits".
+* List <edge_data> targets - A list that stores the ribs with fruit.
+* HashMap <Integer, Bots> Robots -HashMap which contains the robots and saves them by the ID of each.
+* graph _graph- contains the graph on which the game is held.
+* private int botToMove- Saves the robot you want to move.
 
 ***
 
