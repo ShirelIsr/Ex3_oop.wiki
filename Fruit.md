@@ -27,9 +27,9 @@ A class that represents a fruit type object, which allows the collection of poin
 * getLocation () - Returns the location of the fruit.
 * setvalue (double value) - Updates the fruit score value.
 * getValue () - Returns the fruit score value.
-* setEdge () - Mounts the rib on which the fruit is located.
-* getEdge () - Returns the rib on which the fruit is located.
-* pointOn (Point3D a, Point3D b, Point3D c) - Auxiliary function for the fruit position on a rib, the function calculates whether a point is on a straight line and returns true and false respectively.
+* setEdge () - Mounts the edge on which the fruit is located.
+* getEdge () - Returns the edge on which the fruit is located.
+* pointOn (Point3D a, Point3D b, Point3D c) - Auxiliary function for the fruit position on a edge, the function calculates whether a point is on a straight line and returns true and false respectively.
 
 
 
