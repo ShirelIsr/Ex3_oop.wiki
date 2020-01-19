@@ -1,4 +1,4 @@
-A package that contains the algorithms you want to graph.
+A package that contains the algorithms used by us in realizing the automatic game.
 
 graph algorithms- The class holds a single graph and you can perform algorithms on those graphs.
 
